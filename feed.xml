@@ -32,6 +32,15 @@
     <itunes:category text="News"/>
     <itunes:image href="https://simon-617-chan.github.io/ApplePodcasts/cover.jpg"/>
     <item>
+      <title>早晨新聞摘要 2026年12月22日</title>
+      <description>2026-12-22早晨新聞摘要（廣東話）</description>
+      <link>https://simon-617-chan.github.io/ApplePodcasts/#news-digest-2026-12-22-morning</link>
+      <pubDate>Tue, 22 Dec 2026 06:50:00 +0800</pubDate>
+      <guid isPermaLink="false">news-digest-2026-12-22-morning</guid>
+      <enclosure url="https://simon-617-chan.github.io/ApplePodcasts/audio/2026-12-22-morning.mp3" length="5545773" type="audio/mpeg"/>
+      <itunes:duration>346</itunes:duration>
+    </item>
+    <item>
       <title>晚間新聞摘要 2026年12月21日</title>
       <description>2026-12-21晚間新聞摘要（廣東話）</description>
       <link>https://simon-617-chan.github.io/ApplePodcasts/#news-digest-2026-12-21-evening</link>
